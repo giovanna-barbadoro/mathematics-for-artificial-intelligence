@@ -1,0 +1,8 @@
+# activate the virtual environment
+# .venv/bin/python3 -m pip install -r requirements.txt
+
+numpy
+pandas
+matplotlib
+scipy
+scikit-image
